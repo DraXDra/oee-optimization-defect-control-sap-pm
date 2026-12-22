@@ -88,7 +88,7 @@ Toàn bộ 57 measures được tổ chức khoa học trong bảng `_Measures`:
 ```text
 ├── dashboards/
 │   └── powerbi/
-│       ├── Toothbrush_Manufacturing_Analysis.pbix  # File Power BI hoàn chỉnh (mở trực tiếp bằng Power BI Desktop)
+│       ├── Toothbrush_Manufacturing_Analysis.pbix  # File Power BI hoàn chỉnh
 │       └── EnterpriseLight_Theme.json              # Theme giao diện Light Blue & White tùy chỉnh
 ├── data/
 │   └── raw/
@@ -98,7 +98,7 @@ Toàn bộ 57 measures được tổ chức khoa học trong bảng `_Measures`:
 ├── reports/
 │   ├── images/                                     # 7 ảnh trực quan Data Model, KPI, Pareto, SMED & K-Means
 │   └── slides/
-│       └── Presentation_BI_Final.pptx              # Slide thuyết trình 23 trang (Storytelling with Data)
+│       └── Presentation_BI_Final.pptx              # Slide thuyết trình
 ├── .gitignore
 └── README.md
 ```
