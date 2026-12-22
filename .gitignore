@@ -1,0 +1,16 @@
+# Environment variables & secrets
+.env
+.env.*
+*.env
+*.key
+*.pem
+secrets.*
+
+# Power BI local cache & user settings
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# OS & Office temp files
+.DS_Store
+Thumbs.db
+~$*
